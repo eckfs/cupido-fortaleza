@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Cupido r/Fortaleza</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] },
+          colors: {
+            reddit: {
+              orange: '#FF4500',
+              orangeHover: '#E03D00',
+              orangeLight: '#FFF0EB',
+              bg: '#F6F7F8',
+              border: '#EDEFF1',
+              text: '#1C1C1C',
+              muted: '#7C7C7C',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-reddit-bg text-reddit-text font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Cabeçalho -->
+  <header class="bg-white border-b border-reddit-border sticky top-0 z-20">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+      <a href="./" class="flex items-center gap-3 hover:opacity-90 transition">
+        <div class="w-10 h-10 rounded-xl bg-reddit-orange flex items-center justify-center shrink-0 shadow-sm">
+          <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2v3" />
+            <circle cx="12" cy="2" r="1" fill="currentColor" stroke="none" />
+            <rect x="4" y="7" width="16" height="12" rx="6" />
+            <path d="M9 12.5c0-.8.7-1.5 1.5-1.5.6 0 1.2.4 1.5.9.3-.5.9-.9 1.5-.9.8 0 1.5.7 1.5 1.5 0 1.5-3 3.2-3 3.2s-3-1.7-3-3.2z" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-base sm:text-lg font-extrabold tracking-tight text-reddit-text">
+            Cupido <span class="text-reddit-orange">r/Fortaleza</span>
+          </span>
+          <span class="block text-xs text-reddit-muted">Política de Privacidade</span>
+        </div>
+      </a>
+      <a href="./termos.html" class="text-xs sm:text-sm font-semibold text-reddit-orange hover:underline whitespace-nowrap">
+        Ver Termos
+      </a>
+    </div>
+  </header>
+
+  <!-- Conteúdo -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-8">
+    <article class="bg-white rounded-2xl border border-reddit-border shadow-sm p-6 sm:p-10 space-y-8">
+      <div class="border-b border-reddit-border pb-6">
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200 mb-3">
+          Sem fotos • Sem venda de dados
+        </span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-reddit-text">
+          Política de Privacidade
+        </h1>
+        <p class="text-sm text-reddit-muted mt-2">
+          Última atualização: <strong>20 de dezembro de 2026</strong>
+        </p>
+        <p class="text-sm sm:text-base text-slate-700 mt-4 leading-relaxed">
+          Transparência é prioridade no <strong>Cupido r/Fortaleza</strong>. Esta política explica, de forma direta e sem juridiquês, exatamente quais informações coletamos, onde elas ficam guardadas e como você mantém controle total sobre o seu perfil — em alinhamento com a <strong>LGPD (Lei Geral de Proteção de Dados)</strong>.
+        </p>
+      </div>
+
+      <!-- Garantias principais -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="bg-reddit-bg border border-reddit-border rounded-xl p-4">
+          <p class="text-xs font-bold uppercase tracking-wide text-reddit-orange mb-1">Zero Fotos</p>
+          <p class="text-xs text-slate-600 leading-relaxed">O app não pede, não recebe e não armazena fotos ou vídeos seus.</p>
+        </div>
+        <div class="bg-reddit-bg border border-reddit-border rounded-xl p-4">
+          <p class="text-xs font-bold uppercase tracking-wide text-reddit-orange mb-1">Dentro do Reddit</p>
+          <p class="text-xs text-slate-600 leading-relaxed">Os dados ficam apenas no banco interno (Redis) da plataforma Reddit Devvit.</p>
+        </div>
+        <div class="bg-reddit-bg border border-reddit-border rounded-xl p-4">
+          <p class="text-xs font-bold uppercase tracking-wide text-reddit-orange mb-1">Exclusão Imediata</p>
+          <p class="text-xs text-slate-600 leading-relaxed">Você pode apagar seu perfil a qualquer momento e ele some do painel na hora.</p>
+        </div>
+      </div>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">1. Quais dados são coletados?</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Coletamos apenas o mínimo necessário para montar seu card no mural:
+        </p>
+        <ul class="text-sm sm:text-base text-slate-700 space-y-2 list-disc list-inside leading-relaxed">
+          <li><strong>Nome de usuário do Reddit (<code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">u/usuario</code>):</strong> obtido automaticamente da sua sessão autenticada no Reddit.</li>
+          <li><strong>Dados preenchidos voluntariamente por você:</strong> idade, gênero, quem você procura, bairro, zona de Fortaleza, bio curta (até 220 caracteres), tags de interesses e cor do avatar de iniciais.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">2. O que nós NÃO coletamos</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Para sua tranquilidade, o Cupido r/Fortaleza <strong>não coleta</strong>:
+        </p>
+        <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc list-inside leading-relaxed">
+          <li>E-mail, senha do Reddit, telefone ou documentos pessoais;</li>
+          <li>Fotos, imagens ou arquivos de mídia;</li>
+          <li>Localização GPS em tempo real;</li>
+          <li>Conteúdo das suas mensagens privadas (DMs) no Reddit.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">3. Onde os dados ficam armazenados?</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Na versão oficial embutida no Reddit (via <strong>Reddit Devvit</strong>), os perfis são salvos exclusivamente no armazenamento interno <strong>Redis</strong> fornecido e hospedado pela própria plataforma do Reddit. Não há servidor externo próprio nem transferência dos seus dados para terceiros.
+        </p>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          <em>Nota sobre a página de demonstração (MVP):</em> caso você teste o protótipo estático fora do Reddit, os dados de teste ficam salvos apenas localmente no seu próprio navegador (<code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">localStorage</code>) e não são enviados para lugar nenhum.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">4. Como os dados são usados e quem pode ver</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          As informações do seu card ficam visíveis apenas para outros usuários que abrirem o painel do Cupido r/Fortaleza no subreddit. Nós <strong>não vendemos, não alugamos e não compartilhamos</strong> seus dados com anunciantes, corretores de dados ou qualquer serviço externo.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">5. Seus direitos (edição e exclusão)</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Você tem controle total sobre o seu perfil. A qualquer momento, basta abrir o painel do aplicativo, clicar em <strong>“Criar / Editar Meu Perfil”</strong> e:
+        </p>
+        <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc list-inside leading-relaxed">
+          <li><strong>Atualizar</strong> qualquer informação do seu card; ou</li>
+          <li><strong>Excluir</strong> o seu perfil — o registro é removido imediatamente do banco de dados do aplicativo.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">6. Dicas de privacidade ao usar o mural</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Recomendamos que você <strong>não</strong> coloque seu número de WhatsApp, endereço residencial, local de trabalho ou Instagram aberto diretamente na bio. Use a DM do Reddit primeiro e só compartilhe contatos pessoais quando se sentir realmente confortável.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-lg font-bold text-reddit-text">7. Contato sobre privacidade</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          Se tiver qualquer dúvida sobre como seus dados são tratados ou quiser solicitar ajuda com a remoção de informações, entre em contato via Modmail do subreddit onde o app está instalado ou diretamente com o desenvolvedor no Reddit:
+          <a href="https://www.reddit.com/user/UnhappyRegister1680" target="_blank" rel="noopener noreferrer" class="font-semibold text-reddit-orange hover:underline">u/UnhappyRegister1680</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="bg-white border-t border-reddit-border py-6 px-4 text-center text-xs text-reddit-muted space-y-2">
+    <div class="flex items-center justify-center gap-4">
+      <a href="./" class="hover:text-reddit-orange transition">Painel (MVP)</a>
+      <span>•</span>
+      <a href="./termos.html" class="hover:text-reddit-orange transition">Termos de Uso</a>
+      <span>•</span>
+      <a href="./privacidade.html" class="font-semibold text-reddit-text">Política de Privacidade</a>
+    </div>
+    <p>Cupido r/Fortaleza — Projeto comunitário via Reddit Devvit. Não afiliado oficialmente à Reddit, Inc.</p>
+  </footer>
+</body>
+</html>
